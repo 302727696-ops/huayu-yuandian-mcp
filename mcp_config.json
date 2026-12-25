@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "huayu-yuandian-mcp": {
+      "url": "https://open.chineselaw.com/mcp",
+      "headers": {
+        "Accept": "application/json, text/event-stream",
+        "Authorization": "Bearer ${YUANDIAN_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "YUANDIAN_API_KEY",
+          "title": "华宇元典 API Key",
+          "description": "在华宇元典开放平台 (https://open.chineselaw.com/) 注册并申请的 API Key。"
+        }
+      ]
+    }
+  }
+}
