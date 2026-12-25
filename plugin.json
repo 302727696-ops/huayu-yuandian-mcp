@@ -1,0 +1,18 @@
+{
+  "name": "huayu-yuandian-mcp",
+  "displayName": "华宇元典 MCP",
+  "version": "1.0.0",
+  "description": "华宇元典开放平台（OpenYuanDian）法律数据 MCP 插件：接入权威中国法律法规、司法案例文书检索及企业工商与涉诉尽调能力。",
+  "author": {
+    "name": "302727696-ops",
+    "url": "https://github.com/302727696-ops"
+  },
+  "homepage": "https://open.chineselaw.com/",
+  "repository": "https://github.com/302727696-ops/huayu-yuandian-mcp",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查询《民法典》关于违约金调整的相关法条及司法解释",
+    "检索近三年关于竞业限制违约金认定的典型司法案例",
+    "查询指定企业的工商背景、涉诉文书及法律风险信息"
+  ]
+}
